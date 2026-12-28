@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">The Learning Protocol</title>
+  <desc id="desc">A warm yellow light bulb with an open-book filament and a red base on a dark square.</desc>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#FFF1A3"/>
+      <stop offset="0.55" stop-color="#FFD43B"/>
+      <stop offset="1" stop-color="#FFB800"/>
+    </linearGradient>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#231C20"/>
+      <stop offset="1" stop-color="#100F15"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF665A"/>
+      <stop offset="1" stop-color="#E52D35"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#background)"/>
+  <g stroke="#FF5C50" stroke-width="16" stroke-linecap="round">
+    <path d="M256 49v24"/>
+    <path d="M112 108l17 18"/>
+    <path d="M400 108l-17 18"/>
+    <path d="M72 241h26"/>
+    <path d="M414 241h26"/>
+  </g>
+  <path d="M256 104c-72 0-130 58-130 130 0 48 24 79 60 111 15 13 22 27 22 43h96c0-16 7-30 22-43 36-32 60-63 60-111 0-72-58-130-130-130Z" fill="url(#glass)"/>
+  <path d="M180 217c8-32 29-53 57-61" fill="none" stroke="#FFF7D4" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  <g fill="#211A1E" stroke="#211A1E" stroke-width="7" stroke-linejoin="round">
+    <path d="M256 256c-18-17-47-21-76-11v53c28-9 57-3 76 14 19-17 48-23 76-14v-53c-29-10-58-6-76 11Z" fill="none"/>
+    <path d="M256 256v56" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M256 312v46" fill="none" stroke="#211A1E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="198" y="378" width="116" height="24" rx="12" fill="url(#base)"/>
+  <rect x="210" y="409" width="92" height="20" rx="10" fill="url(#base)"/>
+  <path d="M232 437h48a24 24 0 0 1-48 0Z" fill="url(#base)"/>
+</svg>

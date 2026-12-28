@@ -8,10 +8,12 @@
     "developerName": "erfan khooshemehry",
     "displayName": "The Learning Protocol",
     "longDescription": "Learn from a book, a supplied path, or any topic. The tutor teaches progressively with conceptual intuition, rigor, curiosity, cognitive-load management, meaningful visuals or mathematical derivations, and three challenging questions. Without a supplied source or path it first creates a proportionate, prerequisite-aware learning route. At review checkpoints or on request, it guides active recall and consolidation.",
-    "shortDescription": "Deep, structured learning"
+    "shortDescription": "Deep, structured learning",
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg"
   },
   "name": "the-learning-skill-personal",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A rigorous personal tutor for source-based and source-free learning: six mandatory teaching modules, coordinated by the user's original teaching prompt, plus conditional curriculum planning and review.",
   "author": {
     "name": "erfan khooshemehry",
