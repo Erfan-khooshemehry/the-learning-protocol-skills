@@ -4,7 +4,7 @@
     "email": "erfankhooshemehry@gmail.com",
     "name": "erfan khooshemehry"
   },
-  "description": "A rigorous personal tutor for source-based and source-free learning: six mandatory teaching modules, coordinated by the user's original teaching prompt, plus conditional curriculum planning.",
+  "description": "A rigorous personal tutor for source-based and source-free learning: six mandatory teaching modules, coordinated by the user's original teaching prompt, plus conditional curriculum planning and review.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -15,7 +15,7 @@
         "defaultPrompt": "با The Learning Protocol این موضوع را عمیق، مرحله‌به‌مرحله و متناسب با پیش‌زمینه‌ام به من آموزش بده.",
         "developerName": "erfan khooshemehry",
         "displayName": "The Learning Protocol",
-        "longDescription": "Learn from a book, a supplied path, or any topic. The tutor teaches progressively with conceptual intuition, rigor, curiosity, cognitive-load management, meaningful visuals or mathematical derivations, and three challenging questions. Without a supplied source or path it first creates a proportionate, prerequisite-aware learning route.",
+        "longDescription": "Learn from a book, a supplied path, or any topic. The tutor teaches progressively with conceptual intuition, rigor, curiosity, cognitive-load management, meaningful visuals or mathematical derivations, and three challenging questions. Without a supplied source or path it first creates a proportionate, prerequisite-aware learning route. At review checkpoints or on request, it guides active recall and consolidation.",
         "shortDescription": "Deep, structured learning"
       }
     }
@@ -30,5 +30,5 @@
     "curriculum"
   ],
   "name": "the-learning-skill-personal",
-  "version": "1.0.1"
+  "version": "1.1.0"
 }
