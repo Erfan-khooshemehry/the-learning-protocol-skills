@@ -1,19 +1,21 @@
 {
-  "author": {
-    "email": "erfankhooshemehry@gmail.com",
-    "name": "erfan khooshemehry"
-  },
-  "description": "A rigorous personal tutor for source-based and source-free learning: six mandatory teaching modules, coordinated by the user's original teaching prompt, plus conditional curriculum planning.",
   "interface": {
     "capabilities": [
       "Interactive"
     ],
     "category": "Education & Research",
-    "defaultPrompt": "\u0628\u0627 The Learning Skill \u0627\u06cc\u0646 \u0645\u0648\u0636\u0648\u0639 \u0631\u0627 \u0639\u0645\u06cc\u0642\u060c \u0645\u0631\u062d\u0644\u0647\u200c\u0628\u0647\u200c\u0645\u0631\u062d\u0644\u0647 \u0648 \u0645\u062a\u0646\u0627\u0633\u0628 \u0628\u0627 \u067e\u06cc\u0634\u200c\u0632\u0645\u06cc\u0646\u0647\u200c\u0627\u0645 \u0628\u0647 \u0645\u0646 \u0622\u0645\u0648\u0632\u0634 \u0628\u062f\u0647.",
+    "defaultPrompt": "\u0628\u0627 The Learning Protocol \u0627\u06cc\u0646 \u0645\u0648\u0636\u0648\u0639 \u0631\u0627 \u0639\u0645\u06cc\u0642\u060c \u0645\u0631\u062d\u0644\u0647\u200c\u0628\u0647\u200c\u0645\u0631\u062d\u0644\u0647 \u0648 \u0645\u062a\u0646\u0627\u0633\u0628 \u0628\u0627 \u067e\u06cc\u0634\u200c\u0632\u0645\u06cc\u0646\u0647\u200c\u0627\u0645 \u0628\u0647 \u0645\u0646 \u0622\u0645\u0648\u0632\u0634 \u0628\u062f\u0647.",
     "developerName": "erfan khooshemehry",
-    "displayName": "The Learning Skill",
+    "displayName": "The Learning Protocol",
     "longDescription": "Learn from a book, a supplied path, or any topic. The tutor teaches progressively with conceptual intuition, rigor, curiosity, cognitive-load management, meaningful visuals or mathematical derivations, and three challenging questions. Without a supplied source or path it first creates a proportionate, prerequisite-aware learning route.",
     "shortDescription": "Deep, structured learning"
+  },
+  "name": "the-learning-skill-personal",
+  "version": "1.0.1",
+  "description": "A rigorous personal tutor for source-based and source-free learning: six mandatory teaching modules, coordinated by the user's original teaching prompt, plus conditional curriculum planning.",
+  "author": {
+    "name": "erfan khooshemehry",
+    "email": "erfankhooshemehry@gmail.com"
   },
   "keywords": [
     "learning",
@@ -24,7 +26,5 @@
     "ADHD-friendly",
     "curriculum"
   ],
-  "name": "the-learning-skill-personal",
-  "skills": "./skills",
-  "version": "1.0.0"
+  "skills": "./skills"
 }

@@ -3,7 +3,7 @@ name: the-learning-skill
 description: "Master skill for teaching or explaining any topic in depth, from a supplied source or independently; use for every learning/explanation request within this plugin. Read and apply all six teaching modules; invoke learning-path-design only if both source and path are absent."
 ---
 
-# The Learning Skill — Master
+# The Learning Protocol — Master
 
 ## Core contract (user's original teaching prompt)
 
